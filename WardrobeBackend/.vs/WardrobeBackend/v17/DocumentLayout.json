@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|c:\\users\\nadja\\desktop\\softversko\\softversko\\wardrobebackend\\models\\vremenskiuslovi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|solutionrelative:models\\vremenskiuslovi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\models\\planoblacenja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|solutionrelative:models\\planoblacenja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\models\\korisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|solutionrelative:models\\korisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|solutionrelative:models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\models\\kombinacija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|solutionrelative:models\\kombinacija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\controllers\\odecacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|solutionrelative:controllers\\odecacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\controllers\\korisnikcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|solutionrelative:controllers\\korisnikcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\controllers\\kombinacijacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C80D5B5-E3CE-3BAD-66C3-70B5E6FF549E}|WardrobeBackend.csproj|solutionrelative:controllers\\kombinacijacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VremenskiUslovi.cs",
+              "DocumentMoniker": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Models\\VremenskiUslovi.cs",
+              "RelativeDocumentMoniker": "Models\\VremenskiUslovi.cs",
+              "ToolTip": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Models\\VremenskiUslovi.cs",
+              "RelativeToolTip": "Models\\VremenskiUslovi.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:42:21.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlanOblacenja.cs",
+              "DocumentMoniker": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Models\\PlanOblacenja.cs",
+              "RelativeDocumentMoniker": "Models\\PlanOblacenja.cs",
+              "ToolTip": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Models\\PlanOblacenja.cs",
+              "RelativeToolTip": "Models\\PlanOblacenja.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:42:18.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Korisnik.cs",
+              "DocumentMoniker": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Models\\Korisnik.cs",
+              "RelativeDocumentMoniker": "Models\\Korisnik.cs",
+              "ToolTip": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Models\\Korisnik.cs",
+              "RelativeToolTip": "Models\\Korisnik.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:42:15.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Models\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "Models\\LoginRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:42:13.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Kombinacija.cs",
+              "DocumentMoniker": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Models\\Kombinacija.cs",
+              "RelativeDocumentMoniker": "Models\\Kombinacija.cs",
+              "ToolTip": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Models\\Kombinacija.cs",
+              "RelativeToolTip": "Models\\Kombinacija.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:42:10.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OdecaController.cs",
+              "DocumentMoniker": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Controllers\\OdecaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OdecaController.cs",
+              "ToolTip": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Controllers\\OdecaController.cs",
+              "RelativeToolTip": "Controllers\\OdecaController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:32:27.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KorisnikController.cs",
+              "DocumentMoniker": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Controllers\\KorisnikController.cs",
+              "RelativeDocumentMoniker": "Controllers\\KorisnikController.cs",
+              "ToolTip": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Controllers\\KorisnikController.cs",
+              "RelativeToolTip": "Controllers\\KorisnikController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:32:25.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KombinacijaController.cs",
+              "DocumentMoniker": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Controllers\\KombinacijaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\KombinacijaController.cs",
+              "ToolTip": "C:\\Users\\Nadja\\Desktop\\Softversko\\Softversko\\WardrobeBackend\\Controllers\\KombinacijaController.cs",
+              "RelativeToolTip": "Controllers\\KombinacijaController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:32:21.102Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

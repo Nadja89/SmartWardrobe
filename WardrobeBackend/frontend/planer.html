@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Nedeljni planer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+<nav class="top-nav">
+    <h2> Nedeljni planer</h2>
+    <a href="dashboard.html" class="back-link">← Nazad</a>
+</nav>
+
+<main class="dashboard-container">
+
+    <section class="welcome-card">
+        <h1>Isplaniraj celu nedelju</h1>
+        <p>Odaberi odeću za svaki dan unapred.</p>
+    </section>
+
+    <section class="plan-card">
+        <div id="weekGrid" class="week-grid"></div>
+
+        <button id="saveWeek"> Sačuvaj nedelju</button>
+        <p id="status"></p>
+    </section>
+    <section class="welcome-card" style="margin-top: 30px;">
+    <h2> Tvoj trenutni plan za ovu nedelju</h2>
+    <div id="prikazPlana" class="week-grid">
+        </div>
+</section>
+
+</main>
+
+<script src="planer.js"></script>
+</body>
+</html>

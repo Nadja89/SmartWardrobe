@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Današnji plan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+<nav class="top-nav">
+    <h2>📅 Današnji plan</h2>
+    <a href="dashboard.html" class="back-link">← Nazad</a>
+</nav>
+
+<main class="dashboard-container">
+    <section class="welcome-card">
+        <h1>Šta danas nosiš?</h1>
+        <p>Sklopi savršen autfit birajući po kategorijama.</p>
+    </section>
+
+    <section class="plan-card">
+        <form id="planForm">
+            <div class="form-group">
+                <label for="datum">Datum</label>
+                <input type="date" id="datum" required>
+            </div>
+
+            <div id="kategorijeContainer" class="kategorije-wrapper">
+                <p>Učitavanje tvojih stvari...</p>
+            </div>
+
+            <button type="submit" class="btn-save"> Sačuvaj kompletan autfit</button>
+
+            <p id="status" class="status-msg"></p>
+        </form>
+    </section>
+    <section class="welcome-card">
+    <h2> Tvoji sačuvani autfiti</h2>
+    <p>Pogledaj šta si planirala za naredne dane.</p>
+</section>
+
+<section id="prikazSvihPlanova" class="planovi-container">
+    <p class="učitavanje">Učitavam tvoje planove...</p>
+</section>
+</main>
+
+<script src="plan.js"></script>
+</body>
+</html>

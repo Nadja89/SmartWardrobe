@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Wardrobe Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+<nav class="top-nav">
+    <h2>SmartWardrobe</h2>
+    <button id="logoutBtn">Odjavi se</button>
+</nav>
+
+<main class="dashboard-container">
+
+    <section class="welcome-card">
+        <h1>Dobrodošla </h1>
+        <p>Upravljaj garderobom i planiraj svoje kombinacije.</p>
+    </section>
+
+    <section class="filter-section">
+    <div class="filter-card">
+        <h3>🔍 Pretraga garderobe</h3>
+        <div class="filter-controls">
+            <input type="text" id="searchInput" placeholder="Pretraži po boji ili tipu...">
+            <select id="kategorijaSearch">
+                <option value="">Sve kategorije</option>
+                <option value="gornji deo">Gornji deo</option>
+                <option value="donji deo">Donji deo</option>
+                <option value="aksesoar">Aksesoar</option>
+                <option value="obuca">Obuća</option>
+            </select>
+        </div>
+
+        <div id="prikazGarderobe" class="results-grid"></div>
+    </div>
+</section>
+
+    <section class="cards-grid">
+        <div class="card">
+            <h3>📅 Današnji plan</h3>
+            <p>Proveri šta danas nosiš</p>
+            <a href="plan.html">Otvori</a>
+        </div>
+
+        <div class="card">
+            <h3>📊 Statistika</h3>
+            <p>Najčešće nošeni komadi</p>
+            <a href="statistika.html">Pogledaj</a>
+        </div>
+
+        <div class="card">
+            <h3>👚 Garderoba</h3>
+            <p>Dodaj i upravljaj odećom</p>
+            <a href="odeca.html">Uredi</a>
+        </div>
+        
+        <div class="card">
+            <h3>📝 Nedeljni planer</h3>
+            <p>Izbor odece na nedeljnom nivou</p>
+            <a href="planer.html"> Prikazi</a>
+        </div>
+        <div class="card">
+            <h3>👜 Kombinacije</h3>
+            <p>Predlozi kombinacija</p>
+            <a href="kombinacije.html">Vidi</a>
+        </div>
+    </section>
+
+</main>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

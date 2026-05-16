@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Kombinacije</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+<nav class="top-nav">
+    <h2>👗 Odevne kombinacije</h2>
+    <a href="dashboard.html" class="back-link">← Nazad</a>
+</nav>
+
+<main class="dashboard-container">
+
+
+    <section class="welcome-card">
+        <h1>Kreiraj kombinaciju</h1>
+        <p>Izaberi delove garderobe i sačuvaj kombinaciju.</p>
+    </section>
+
+    <div id="vreme-prikaz" style="padding: 15px; background: #f0f8ff; border-radius: 8px; margin-bottom: 20px; text-align: center;">
+    <p>Učitavam vremensku prognozu...</p>
+</div>
+
+    <section class="plan-card">
+        <form id="kombinacijaForm">
+
+            <label>Gornji deo</label>
+            <select id="gornjiSelect" required></select>
+
+            <label>Donji deo</label>
+            <select id="donjiSelect" required></select>
+
+            <label>Obuća</label>
+            <select id="obucaSelect" required></select>
+
+            <label>Aksesoar (opciono)</label>
+            <select id="aksesoarSelect"></select>
+
+            <button type="submit"> Sačuvaj kombinaciju</button>
+
+            <p id="status"></p>
+        </form>
+    </section>
+
+    <section class="plan-list">
+        <h3>📌 Sačuvane kombinacije</h3>
+        <ul id="kombinacijeLista"></ul>
+    </section>
+
+</main>
+
+<script src="kombinacije.js"></script>
+</body>
+</html>

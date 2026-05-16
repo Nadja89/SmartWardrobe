@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Plan oblačenja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Dodaj plan oblačenja</h2>
+
+<form id="planForm">
+    <input type="date" id="datum" required />
+    <input type="number" id="korisnikId" placeholder="Korisnik ID" required />
+    <input type="number" id="odecaId" placeholder="Odeća ID" required />
+    <button type="submit">Dodaj plan</button>
+</form>
+
+<h2>Planovi korisnika</h2>
+<button onclick="ucitajPlanove()">Učitaj planove</button>
+
+<ul id="planovi"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>

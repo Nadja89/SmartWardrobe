@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garderoba | Dodavanje</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="dashboard-body">
+
+    <nav class="top-nav">
+        <div class="nav-content">
+            <h2>👗 Moja Garderoba</h2>
+            <a href="dashboard.html" class="back-link">← Nazad</a>
+        </div>
+    </nav>
+
+    <main class="dashboard-container">
+
+        <section class="card fade-in">
+            <div class="card-header">
+                <h1>Dodaj novu odeću</h1>
+                <p class="subtitle">Unesi osnovne informacije i fotografiju</p>
+            </div>
+
+            <form id="odecaForm" class="form-grid">
+                
+                <div class="input-group">
+                    <label>Fotografija</label>
+                    <input type="file" id="slika" accept="image/*" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="tip">Tip odeće</label>
+                    <input type="text" id="tip" list="tipovi-lista" placeholder="npr. duks, košulja, kaput..." required class="text-input">
+                    <datalist id="tipovi-lista">
+                        <option value="Majica">
+                        <option value="Duks">
+                        <option value="Pantalone">
+                        <option value="Haljina">
+                        <option value="Jakna">
+                        <option value="Džemper">
+                    </datalist>
+                </div>
+
+                <div class="input-group">
+                    <label>Kategorija</label>
+                    <select id="kategorija" required>
+                        <option value="Gornji deo">Gornji deo</option>
+                        <option value="Donji deo">Donji deo</option>
+                        <option value="Obuća">Obuća</option>
+                        <option value="Aksesoar">Aksesoar</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Boja</label>
+                    <input type="text" id="boja" placeholder="npr. ljubičasta" required class="text-input">
+                </div>
+
+                <div class="input-group">
+                    <label>Sezona</label>
+                    <select id="sezona">
+                        <option value="Sve sezone">Sve sezone</option>
+                        <option value="Leto">Leto</option>
+                        <option value="Proleće">Proleće</option>
+                        <option value="Jesen">Jesen</option>
+                        <option value="Zima">Zima</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="primary-btn">
+                    <span>Sačuvaj</span>
+                </button>
+
+                <p id="status" class="status-msg"></p>
+            </form>
+        </section>
+
+        <section class="card fade-in">
+            <div class="card-header">
+                <h1>Nedavno dodato</h1>
+                <p class="subtitle">Pregled tvoje garderobe u ormaru</p>
+            </div>
+
+            <div id="garderobaGrid" class="grid-container">
+                </div>
+        </section>
+
+    </main>
+
+    <script src="odeca.js"></script>
+
+</body>
+</html>
